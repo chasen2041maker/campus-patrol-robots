@@ -1,0 +1,10 @@
+patrol_tracker:
+  ros__parameters:
+    cloud_topic: /points
+    fixed_frame: odom
+    base_frame: base_link
+    ground_z: -0.05
+    eps: 0.35
+    min_samples: 8
+    gate: 1.0
+    max_misses: 8
