@@ -1,0 +1,13 @@
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+data/*
+!data/README.md
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+basics/cpp/build/
+.vscode/
+.idea/
+.DS_Store
